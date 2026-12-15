@@ -5,10 +5,16 @@ headless tests and its first user.
 
 ## H1: kinds and proposals
 
-- [ ] `engine_t`, `kind_t` and the kind registry.
+Needed early: fortoffice's Word reader (O0) is built as a kind before its
+window, so FortShell can show it unchanged. forthost depends on fortstd and
+FortUI only.
+
+- [ ] `engine_t`, `kind_t` with the commands of each kind, and the kind
+      registry.
 - [ ] Proposals: text diff, review per hunk, apply as one undo step.
 
-Acceptance: fortedit's code kind implements `kind_t`, and a scripted proposal
+Acceptance: fortedit's code kind and fortoffice's docx kind implement
+`kind_t`, and a scripted proposal
 over three files applies only the accepted hunks and undoes in one step.
 
 ## H2: extension host

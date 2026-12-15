@@ -43,6 +43,7 @@ contains
     procedure(ops_i),      deferred :: operations  ! typed edits it accepts
     procedure(propose_i),  deferred :: propose     ! edits -> proposal and diff
     procedure(apply_i),    deferred :: apply       ! chosen hunks, one undo step
+    procedure(cmds_i),     deferred :: commands    ! FortUI commands it offers
 end type
 
 type, abstract, extends(engine_t) :: kind_t
@@ -56,6 +57,19 @@ model reads source and structure instead of screenshots. An engine runs without
 a window, so a headless process can serve every document kind to an agent
 over MCP. FortUI opens window and GPU libraries only at run time, so a headless
 process needs neither.
+
+## Kinds and hosts
+
+A kind declares commands in FortUI's command registry and accepts targets, but
+binds no keys or gestures of its own. The host binds them:
+
+| Host | Kinds | Binding of commands |
+|---|---|---|
+| Standalone applications: `fortoffice`, `fed`, `fortphoto` | one or a few | Menu bar and toolbars (classic) or command bar (Fluent), the usual shortcuts, on FortUI's application shell |
+| FortShell | every registered kind | Its document-centric grammar: typing starts a request, a tap starts voice, the pen writes, a command palette, no chrome |
+
+The same file opens as the same kind with the same view and operations in
+either host.
 
 ## Extensions
 
@@ -75,7 +89,8 @@ extensions on the server and the page reaches them over HTTP.
 | Repository | Uses |
 |---|---|
 | [fortedit](https://github.com/lazy-fortran/fortedit) | Kind interface (implements the code kind), extension host, proposals, ACP and MCP |
-| [fortoffice](https://github.com/lazy-fortran/fortoffice) | Kind interface, implemented by its page, sheet and slide kinds |
+| [fortoffice](https://github.com/lazy-fortran/fortoffice) | Kind interface, implemented by its docx, WYSIWYM page, sheet and slide kinds, and a standalone host |
+| [fortphoto](https://github.com/lazy-fortran/fortphoto) | Kind interface, implemented by its photo kind, and a standalone host |
 | [FortShell](https://github.com/lazy-fortran/fortshell) | Everything. Conversation, jobs and listening without push-to-talk are its own. |
 
 The full split of repositories is in FortShell's
