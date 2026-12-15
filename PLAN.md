@@ -9,8 +9,8 @@ Needed early: fortoffice's Word reader (O0) is built as a kind before its
 window, so FortShell can show it unchanged. forthost depends on fortstd and
 FortUI only.
 
-- [ ] `engine_t`, `kind_t` with the commands of each kind, and the kind
-      registry.
+- [x] `engine_t`, `kind_t` with the commands of each kind, and the kind
+      registry (`forthost_kind`, `forthost_registry`).
 - [ ] Proposals: text diff, review per hunk, apply as one undo step.
 
 Acceptance: fortedit's code kind and fortoffice's docx kind implement

@@ -7,7 +7,8 @@ document kinds, extensions and AI agents. Every change a user or an agent makes
 takes the same path through it: a request at a target becomes typed operations
 on a document, which apply directly or after review as a proposal.
 
-Status: design. [DESIGN.md](DESIGN.md) describes the library and
-[PLAN.md](PLAN.md) the delivery order. There is no code yet.
+Status: the kind interface and registry of H1 exist; proposals do not yet.
+[DESIGN.md](DESIGN.md) describes the library and [PLAN.md](PLAN.md) the
+delivery order.
 
 forthost is MIT licensed ([LICENSE](LICENSE)).
