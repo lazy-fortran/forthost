@@ -28,7 +28,7 @@ request ──► target ──► operations ──► proposal ──► apply
 | Intent capture | Target from selection, pointer or pen, request from key, voice or pen |
 | Voice | Push-to-talk, voice activity detection, streaming speech recognition on a configured local endpoint, dictation versus request |
 | Model routing | Chooses a model endpoint by the document's privacy tier (public, internal, confidential), local only for confidential documents |
-| Agents | Agent Client Protocol (ACP) client for agent processes, MCP server generated from a kind's operations |
+| Agents | Through [forty](https://github.com/lazy-fortran/forty): Forty and `forty mcp` act on a kind's commands and operations; ACP for agent processes |
 
 Commands, key maps and the palette belong to FortUI.
 

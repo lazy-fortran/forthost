@@ -29,7 +29,14 @@ intact, and the `markdown` extension works in fortedit and in FortShell.
 
 ## H3: agents and models
 
-- [ ] ACP client and MCP server generated from an engine's operations.
+The assistant and the agents' entry point live in
+[forty](https://github.com/lazy-fortran/forty): Forty (character, model loop,
+window) and the `forty` command with `forty mcp`, which route each call to the
+app that opens the file. forthost provides what they act on.
+
+- [ ] A kind's commands and operations as tools forty can offer, so an app
+      needs no tool table of its own.
+- [ ] ACP for agent processes hosting Forty.
 - [ ] Model routing by privacy tier.
 
 Acceptance: an external agent edits a document through MCP headless, and the
