@@ -89,8 +89,8 @@ extensions on the server and the page reaches them over HTTP.
 | Repository | Uses |
 |---|---|
 | [fortedit](https://github.com/lazy-fortran/fortedit) | Kind interface (implements the code kind), extension host, proposals, ACP and MCP |
-| [fortoffice](https://github.com/lazy-fortran/fortoffice) | Kind interface, implemented by its docx, WYSIWYM page, sheet and slide kinds, and a standalone host |
-| [fortphoto](https://github.com/lazy-fortran/fortphoto) | Kind interface, implemented by its photo kind, and a standalone host |
+| fortoffice | Kind interface, implemented by its docx, WYSIWYM page, sheet and slide kinds, and a standalone host |
+| fortphoto | Kind interface, implemented by its photo kind, and a standalone host |
 | [FortShell](https://github.com/lazy-fortran/fortshell) | Everything. Conversation, jobs and listening without push-to-talk are its own. |
 
 The full split of repositories is in FortShell's
